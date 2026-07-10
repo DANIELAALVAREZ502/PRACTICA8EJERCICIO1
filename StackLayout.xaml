@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AbsoluteLayoutEJ1PRACT8_6439050.StackLayout"
+             Title="StackLayout">
+
+    <AbsoluteLayout>
+        <Image Source="fondonatural.jpg"
+           AbsoluteLayout.LayoutBounds="0.5, 0.1, 150, 150"
+           AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Label Text="Bienvenido al Ejercicio"
+           FontSize="20"
+           AbsoluteLayout.LayoutBounds="0.5, 0.35, -1, -1"
+           AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Primer Botón"
+            AbsoluteLayout.LayoutBounds="0.5, 0.55, 200, 60"
+            AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Segundo Botón"
+            AbsoluteLayout.LayoutBounds="0.5, 0.75, 200, 60"
+            AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Tercer Botón"
+            AbsoluteLayout.LayoutBounds="0.5, 0.95, 200, 60"
+            AbsoluteLayout.LayoutFlags="PositionProportional" />
+    </AbsoluteLayout>
+</ContentPage>
